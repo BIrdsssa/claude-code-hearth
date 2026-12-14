@@ -1,0 +1,12 @@
+# Never commit conversation data, even by accident
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.tmp
+archive/
+sessions/
+config.json
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "name": "hearth",
+  "owner": { "name": "BIrdsssa" },
+  "plugins": [
+    {
+      "name": "hearth",
+      "source": "./",
+      "description": "Long-term memory for Claude Code: local archive, full-text search, session continuity."
+    }
+  ]
+}
